@@ -22,7 +22,7 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 <br/><b>iDCOL</b>
 </a>
 <br/>Implicit Differentiable Collision Detection
-<br/><sub>`C++`</sub>
+<br/><sub>`C++`</sub> · <a href="https://gvsrobotics.github.io/iDCOL/">Project page</a> 
 </td>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/GVSRobotics/ImplicitRouting">
@@ -30,7 +30,7 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 <br/><b>ImplicitRouting</b>
 </a>
 <br/>A Differentiable Framework for Hollow Tendon-Driven Continuum Robots with Implicit Internal Routing
-<br/><sub>`MATLAB`</sub> · <a href="https://gvsrobotics.github.io/iDCOL/">Project page</a> 
+<br/><sub>`MATLAB`</sub>
 </td>
 </tr>
 
