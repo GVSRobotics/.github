@@ -30,7 +30,7 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 <br/><b>ImplicitRouting</b>
 </a>
 <br/>A Differentiable Framework for Hollow Tendon-Driven Continuum Robots with Implicit Internal Routing
-<br/><sub>`MATLAB`</sub> · <a href="https://gvsrobotics.github.io/projects/iDCOL/">Project page</a> 
+<br/><sub>`MATLAB`</sub> · <a href="https://gvsrobotics.github.io/iDCOL/">Project page</a> 
 </td>
 </tr>
 
