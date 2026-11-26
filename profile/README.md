@@ -2,6 +2,8 @@
 
 Research group building open-source software for soft and hybrid soft-rigid robotics: simulation, collision detection, and continuum-robot design tools.
 
+🌐 **Website: [gvsrobotics.github.io](https://gvsrobotics.github.io/)**: project pages, interactive demos, and browser playgrounds for our libraries.
+
 ## Public repositories
 
 <table>
@@ -31,6 +33,27 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 <br/><sub>`MATLAB`</sub>
 </td>
 </tr>
+
+<tr>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/GVSRobotics/DCOLpp">
+<img src="https://opengraph.githubassets.com/1/GVSRobotics/DCOLpp" width="100%" alt="DCOL++"/>
+<br/><b>DCOL++</b>
+</a>
+<br/>Differentiable Collision Detection for Convex Primitives with Analytic Derivatives
+<br/><sub>`C++`</sub> · <a href="https://gvsrobotics.github.io/projects/dcolpp/">Project page</a> · <a href="https://gvsrobotics.github.io/DCOLpp/">Playground</a>
+</td>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/GVSRobotics/coal">
+<img src="https://opengraph.githubassets.com/1/GVSRobotics/coal" width="100%" alt="COAL"/>
+<br/><b>COAL</b>
+</a>
+<br/>Fork of the Coal Collision Library with Contact Derivatives
+<br/><sub>`C++ · Python`</sub> · <a href="https://gvsrobotics.github.io/projects/coal/">Project page</a> · <a href="https://gvsrobotics.github.io/coal/">Playground</a>
+</td>
+<td width="33%"></td>
+</tr>
+
 </table>
 
 ## Ongoing work (stay tuned)
