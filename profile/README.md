@@ -2,8 +2,6 @@
 
 Research group building open-source software for soft and hybrid soft-rigid robotics: simulation, collision detection, and continuum-robot design tools.
 
-🌐 **Website: [gvsrobotics.github.io](https://gvsrobotics.github.io/)**: project pages, interactive demos, and browser playgrounds for our libraries.
-
 [![Website](https://img.shields.io/badge/website-gvsrobotics.github.io-2b59ff)](https://gvsrobotics.github.io/)
 
 ## Public repositories
