@@ -5,9 +5,7 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 [![Website](https://img.shields.io/badge/website-gvsrobotics.github.io-2b59ff)](https://gvsrobotics.github.io/)
 
 ## Public repositories
-
 <table>
-  
 <tr>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/GVSRobotics/sorosimpp">
@@ -15,7 +13,7 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 <br/><b>SoRoSim++</b>
 </a>
 <br/>Fast simulation of rigid-soft robots with the Geometric Variable Strain model
-<br/><sub>`C++ · Python`</sub> · <a href="https://gvsrobotics.github.io/sorosimpp/">Documentation</a> 
+<br/><sub>`C++ · Python`</sub> · <a href="https://gvsrobotics.github.io/sorosimpp/">Documentation</a>
 </td>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/GVSRobotics/SoRoSim">
@@ -24,14 +22,6 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 </a>
 <br/>A MATLAB Toolbox for Hybrid Soft-Rigid Robots
 <br/><sub>`MATLAB`</sub>
-</td>
-<td align="center" width="33%" valign="top">
-<a href="https://github.com/GVSRobotics/iDCOL">
-<img src="https://opengraph.githubassets.com/1/GVSRobotics/iDCOL" width="100%" alt="iDCOL"/>
-<br/><b>iDCOL</b>
-</a>
-<br/>Implicit Differentiable Collision Detection
-<br/><sub>`C++`</sub> · <a href="https://gvsrobotics.github.io/iDCOL/">Project page</a> 
 </td>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/GVSRobotics/ImplicitRouting">
@@ -44,6 +34,14 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 </tr>
 
 <tr>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/GVSRobotics/iDCOL">
+<img src="https://opengraph.githubassets.com/1/GVSRobotics/iDCOL" width="100%" alt="iDCOL"/>
+<br/><b>iDCOL</b>
+</a>
+<br/>Implicit Differentiable Collision Detection
+<br/><sub>`C++`</sub> · <a href="https://gvsrobotics.github.io/iDCOL/">Project page</a>
+</td>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/GVSRobotics/DCOLpp">
 <img src="https://opengraph.githubassets.com/1/GVSRobotics/DCOLpp" width="100%" alt="DCOL++"/>
@@ -60,9 +58,7 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 <br/>Fork of the Coal Collision Library with Contact Derivatives
 <br/><sub>`C++ · Python`</sub> · <a href="https://gvsrobotics.github.io/projects/coal/">Project page</a> · <a href="https://gvsrobotics.github.io/coal/">Playground</a>
 </td>
-<td width="33%"></td>
 </tr>
-
 </table>
 
 ## Ongoing work (stay tuned)
