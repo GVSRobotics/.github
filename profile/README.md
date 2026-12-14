@@ -7,7 +7,16 @@ Research group building open-source software for soft and hybrid soft-rigid robo
 ## Public repositories
 
 <table>
+  
 <tr>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/GVSRobotics/sorosimpp">
+<img src="https://opengraph.githubassets.com/1/GVSRobotics/sorosimpp" width="100%" alt="SoRoSim++"/>
+<br/><b>SoRoSim++</b>
+</a>
+<br/>Fast simulation of rigid-soft robots with the Geometric Variable Strain model
+<br/><sub>`C++ · Python`</sub> · <a href="https://gvsrobotics.github.io/sorosimpp/">Documentation</a> · <a href="https://gvsrobotics.github.io/sorosimpp/tutorials/">Tutorials</a>
+</td>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/GVSRobotics/SoRoSim">
 <img src="https://opengraph.githubassets.com/1/GVSRobotics/SoRoSim" width="100%" alt="SoRoSim"/>
